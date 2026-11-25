@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="265" viewBox="0 0 850 265">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+    .header { fill: #161b22; }
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; font-size: 13.5px; }
+    .prompt-user { fill: #dc2626; font-weight: bold; }
+    .prompt-path { fill: #58a6ff; font-weight: bold; }
+    .val { fill: #e6edf3; }
+    .muted { fill: #8b949e; }
+    .active { fill: #22c55e; font-weight: bold; }
+    .crimson { fill: #dc2626; font-weight: bold; }
+    .bar-bg { fill: #21262d; }
+    .bar-fill { fill: #dc2626; }
+    @keyframes eq1 { 0%, 100% { height: 6px; y: 222px; } 50% { height: 18px; y: 210px; } }
+    @keyframes eq2 { 0%, 100% { height: 16px; y: 212px; } 50% { height: 7px; y: 221px; } }
+    @keyframes eq3 { 0%, 100% { height: 10px; y: 218px; } 50% { height: 20px; y: 208px; } }
+    @keyframes eq4 { 0%, 100% { height: 18px; y: 210px; } 50% { height: 8px; y: 220px; } }
+    .b1 { animation: eq1 0.8s infinite ease-in-out; }
+    .b2 { animation: eq2 0.6s infinite ease-in-out; }
+    .b3 { animation: eq3 0.9s infinite ease-in-out; }
+    .b4 { animation: eq4 0.7s infinite ease-in-out; }
+  </style>
+
+  
+  <rect x="2" y="2" width="846" height="261" rx="10" class="bg" />
+  <path d="M 12 2 H 838 A 10 10 0 0 1 848 12 V 32 H 2 V 12 A 10 10 0 0 1 12 2 Z" class="header" />
+  <line x1="2" y1="32" x2="848" y2="32" stroke="#30363d" stroke-width="1" />
+  <circle cx="22" cy="17" r="5" fill="#dc2626" />
+  <circle cx="38" cy="17" r="5" fill="#d97706" />
+  <circle cx="54" cy="17" r="5" fill="#16a34a" />
+  <text x="425" y="21" text-anchor="middle" class="mono muted" font-size="12">systemctl &amp; spotatui — tmux session</text>
+
+  
+  <text x="25" y="56" class="mono">
+    <tspan class="prompt-user">sergio@debian</tspan><tspan class="val">:</tspan><tspan class="prompt-path">~</tspan><tspan class="val">$ systemctl list-units --type=service --state=running</tspan>
+  </text>
+
+  <text x="25" y="82" class="mono">
+    <tspan class="active">●</tspan> <tspan class="val">dentix-app.service</tspan>      <tspan class="muted">loaded</tspan> <tspan class="active">active (running)</tspan>  <tspan class="muted">Sistema de gestión odontológica</tspan>
+  </text>
+  <text x="25" y="102" class="mono">
+    <tspan class="active">●</tspan> <tspan class="val">adso-sena.service</tspan>       <tspan class="muted">loaded</tspan> <tspan class="active">active (running)</tspan>  <tspan class="muted">Análisis y Desarrollo de Software</tspan>
+  </text>
+  <text x="25" y="122" class="mono">
+    <tspan class="active">●</tspan> <tspan class="val">debian-sysadmin.service</tspan> <tspan class="muted">loaded</tspan> <tspan class="active">active (running)</tspan>  <tspan class="muted">Entorno CLI, Docker y PostgreSQL</tspan>
+  </text>
+
+  <line x1="25" y1="140" x2="825" y2="140" stroke="#21262d" stroke-width="1" />
+
+  
+  <text x="25" y="164" class="mono">
+    <tspan class="prompt-user">sergio@debian</tspan><tspan class="val">:</tspan><tspan class="prompt-path">~</tspan><tspan class="val">$ spotatui --now-playing</tspan>
+  </text>
+
+  
+  <rect x="28" y="210" width="4" height="18" rx="1" class="bar-fill b1" />
+  <rect x="35" y="212" width="4" height="16" rx="1" class="bar-fill b2" />
+  <rect x="42" y="208" width="4" height="20" rx="1" class="bar-fill b3" />
+  <rect x="49" y="210" width="4" height="18" rx="1" class="bar-fill b4" />
+
+  
+  <text x="68" y="196" class="mono">
+    <tspan class="crimson">[PLAYING]</tspan> <tspan class="val" font-weight="bold">Risk It All</tspan> <tspan class="muted">— Pinned Track</tspan>
+  </text>
+  
+  
+  <rect x="68" y="212" width="520" height="6" rx="3" class="bar-bg" />
+  <rect x="68" y="212" width="340" height="6" rx="3" class="bar-fill" />
+  <text x="600" y="219" class="mono muted" font-size="12">02:14 / 03:28 [LOOP]</text>
+</svg>
