@@ -84,6 +84,11 @@ También me llevé bien con **openSUSE, Manjaro, Q4OS, Kubuntu, Ubuntu, Nya Linu
 
 ## 📈 Actividad Reciente
 
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sergioandreslosadalavao-oss&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent" alt="Estadísticas de GitHub de Sergio" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sergioandreslosadalavao-oss&amp;layout=compact&amp;hide_border=true&amp;theme=transparent" alt="Lenguajes más usados por Sergio" height="160" />
+</div>
+
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
