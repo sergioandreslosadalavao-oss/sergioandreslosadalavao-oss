@@ -43,3 +43,28 @@ jobs:
         with:
           MAX_LINES: 5
           COMMIT_MSG: "chore(profile): actualizar git log reciente"
+          EMPTY_COMMIT_MSG: "chore(profile): mantener workflow activo"
+
+      - name: Strip emoji from README
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("README.md")
+          s = p.read_text(encoding="utf-8")
+          clean = "".join(
+              c for c in s
+              if not (
+                  0x1F000 <= ord(c) <= 0x1FAFF
+                  or 0x2600 <= ord(c) <= 0x27BF
+                  or ord(c) == 0xFE0F
+              )
+          )
+          p.write_text(clean, encoding="utf-8")
+          PY
+          if ! git diff --quiet -- README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore(profile): quitar emojis del log de actividad"
+            git push
+          fi
