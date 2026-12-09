@@ -81,11 +81,11 @@ Gestion de redes y mantenimiento de equipos. Fuera del teclado: videojuegos (sag
 </div>
 
 <!--START_SECTION:activity-->
-1.  Merged PR [#1](https://github.com/sergioandreslosadalavao-oss/educore/pull/1) in [sergioandreslosadalavao-oss/educore](https://github.com/sergioandreslosadalavao-oss/educore)
-2.  Opened PR [#1](https://github.com/sergioandreslosadalavao-oss/educore/pull/1) in [sergioandreslosadalavao-oss/educore](https://github.com/sergioandreslosadalavao-oss/educore)
-3.  Merged PR [#17](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica/pull/17) in [sergioandreslosadalavao-oss/sistema-gestion-academica](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica)
-4.  Opened PR [#17](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica/pull/17) in [sergioandreslosadalavao-oss/sistema-gestion-academica](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica)
-5.  Merged PR [#16](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica/pull/16) in [sergioandreslosadalavao-oss/sistema-gestion-academica](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica)
+1. 🎉 Merged PR [#1](https://github.com/sergioandreslosadalavao-oss/educore/pull/1) in [sergioandreslosadalavao-oss/educore](https://github.com/sergioandreslosadalavao-oss/educore)
+2. 💪 Opened PR [#1](https://github.com/sergioandreslosadalavao-oss/educore/pull/1) in [sergioandreslosadalavao-oss/educore](https://github.com/sergioandreslosadalavao-oss/educore)
+3. 🎉 Merged PR [#17](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica/pull/17) in [sergioandreslosadalavao-oss/sistema-gestion-academica](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica)
+4. 💪 Opened PR [#17](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica/pull/17) in [sergioandreslosadalavao-oss/sistema-gestion-academica](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica)
+5. 🎉 Merged PR [#16](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica/pull/16) in [sergioandreslosadalavao-oss/sistema-gestion-academica](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica)
 <!--END_SECTION:activity-->
 
 ---
