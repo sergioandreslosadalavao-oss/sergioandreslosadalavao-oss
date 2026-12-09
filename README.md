@@ -4,7 +4,63 @@
 
 <br/>
 
-## Stack Tecnológico
+<div align="center">
+
+## 👋 Hola, soy Sergio
+
+**Software Developer (ADSO) · Neiva, Colombia**
+
+Desarrollador enfocado en backend, bases de datos y administración de sistemas. Construyo con Python, Java y PHP y me muevo cómodo entre Docker, PostgreSQL y un entorno terminal serio (fish + tmux).
+
+<a href="https://github.com/sergioandreslosadalavao-oss">
+  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=dc2626" alt="GitHub" />
+</a>
+<a href="https://github.com/sergioandreslosadalavao-oss?tab=repositories">
+  <img src="https://img.shields.io/badge/Repos-0d1117?style=for-the-badge&logo=github&logoColor=dc2626" alt="Repositorios" />
+</a>
+<a href="mailto:chechitopro623@gmail.com">
+  <img src="https://img.shields.io/badge/Contacto-0d1117?style=for-the-badge&logo=gmail&logoColor=dc2626" alt="Contacto" />
+</a>
+
+</div>
+
+<br/>
+
+## 🧠 Sobre mí
+
+| Área | Qué manejo |
+| :--- | :--- |
+| **Lenguajes** | Python, Java, PHP, SQL |
+| **Sistemas y redes** | Gestión de redes y mantenimiento de equipos |
+| **Bases de datos** | PostgreSQL, MySQL |
+| **Herramientas** | Docker, Git, VS Code, OpenCode, fish + tmux |
+
+Fuera del teclado: me va bien con los videojuegos — la saga **Dark Souls** y competitivos como **Brawlhalla** — y con un buen libro. **La metamorfosis**, de Kafka, es de los que más me gustan.
+
+<br/>
+
+## 🐧 Distro hopping
+
+Probé demasiadas distribuciones de Linux. Las que más me gustaron:
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Arch_Linux-17AA9F?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/Debian-A80030?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
+  <img src="https://img.shields.io/badge/NixOS-7BAE42?style=for-the-badge&logo=nixos&logoColor=white" alt="NixOS" />
+</p>
+
+**Actualmente estoy en Debian GNU/Linux 13 (trixie).**
+
+También me llevé bien con **openSUSE, Manjaro, Q4OS, Kubuntu, Ubuntu, Nya Linux, Artix y CachyOS**, y en el camino probé **BlackArch**.
+
+| ⚠️ Veredicto distro |
+| :---: |
+| **Linux Mint es la peor distro** — según mi experiencia, después de muy malas vivencias con ella. |
+| El resto de la lista de arriba, en cambio, me pareció buena. |
+
+<br/>
+
+## 🛠️ Stack Tecnológico
 
 | Área | Tecnologías |
 | :--- | :--- |
@@ -15,7 +71,18 @@
 
 <br/>
 
-## Actividad Reciente
+## 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+| :--- | :--- | :--- |
+| [NEXUS](https://github.com/sergioandreslosadalavao-oss/NEXUS) | Infraestructura self-hosted: Debian, Docker, Caddy y Tailscale | Debian · Docker |
+| [tienda-sena](https://github.com/sergioandreslosadalavao-oss/tienda-sena) | Tienda dockerizada con Docker Compose — proyecto final SENA | JavaScript · Docker |
+| [sistema-gestion-academica](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica) | Sistema de gestión académica | Python · Django · DRF · PostgreSQL |
+| [Colombia-Bank](https://github.com/sergioandreslosadalavao-oss/Colombia-Bank) | Aplicativo bancario de consola | Java |
+
+<br/>
+
+## 📈 Actividad Reciente
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
@@ -23,12 +90,12 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/spotify.svg" alt="Risk It All - Bruno Mars" width="420" />
+  <img src="./assets/status.svg" alt="Now playing: Risk It All - Bruno Mars" width="420" />
   <br/><br/>
   <a href="https://github.com/sergioandreslosadalavao-oss">
     <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=dc2626" alt="GitHub" />
   </a>
-  <a href="mailto:tu_correo@ejemplo.com">
+  <a href="mailto:chechitopro623@gmail.com">
     <img src="https://img.shields.io/badge/Contacto-0d1117?style=for-the-badge&logo=gmail&logoColor=dc2626" alt="Contacto" />
   </a>
 </div>
