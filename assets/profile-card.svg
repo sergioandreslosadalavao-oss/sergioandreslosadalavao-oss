@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="180" viewBox="0 0 850 180">
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+    .tag { fill: #8b949e; font-size: 10px; letter-spacing: 3px; }
+    .name { fill: #e6edf3; font-size: 25px; font-weight: bold; letter-spacing: 1px; }
+    .role { fill: #dc2626; font-size: 12px; font-weight: bold; letter-spacing: 3px; }
+    .label { fill: #8b949e; font-size: 10px; letter-spacing: 2px; }
+    .value { fill: #e6edf3; font-size: 13px; }
+    .rule { stroke: #30363d; stroke-width: 1; }
+    @keyframes sweep { 0% { transform: translateX(-320px); } 100% { transform: translateX(860px); } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+    .sweep { animation: sweep 5s linear infinite; }
+    .pulse { animation: pulse 1.8s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <clipPath id="top">
+      <rect x="1" y="1" width="848" height="7" rx="3" />
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="848" height="178" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="1" y="1" width="848" height="7" rx="3" fill="#161b22" />
+  <g clip-path="url(#top)">
+    <rect class="sweep" x="0" y="1" width="320" height="7" fill="#dc2626" opacity="0.9" />
+  </g>
+
+  <text x="28" y="42" class="mono tag">PROFILE // 001</text>
+  <circle class="pulse" cx="810" cy="38" r="5" fill="#dc2626" />
+  <circle cx="810" cy="38" r="10" fill="none" stroke="#dc2626" stroke-width="1" opacity="0.35" />
+
+  <text x="28" y="88" class="mono name">SERGIO ANDRES LOSADA LAVAO</text>
+  <text x="28" y="116" class="mono role">SOFTWARE DEVELOPER / ADSO</text>
+
+  <line x1="28" y1="136" x2="822" y2="136" class="rule" />
+
+  <text x="28" y="158" class="mono label">BASE</text>
+  <text x="90" y="158" class="mono value">Neiva, Colombia</text>
+
+  <text x="300" y="158" class="mono label">SISTEMA</text>
+  <text x="380" y="158" class="mono value">Debian GNU/Linux 13 (trixie)</text>
+
+  <text x="650" y="158" class="mono label">SHELL</text>
+  <text x="710" y="158" class="mono value">fish + tmux</text>
+</svg>
