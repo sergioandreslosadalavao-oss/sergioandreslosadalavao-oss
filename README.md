@@ -81,11 +81,11 @@ Gestion de redes y mantenimiento de equipos. Fuera del teclado: videojuegos (sag
 </div>
 
 <!--START_SECTION:activity-->
-1.  Merged PR [#1](https://github.com/sergioandreslosadalavao-oss/educore/pull/1) in [sergioandreslosadalavao-oss/educore](https://github.com/sergioandreslosadalavao-oss/educore)
-2.  Opened PR [#1](https://github.com/sergioandreslosadalavao-oss/educore/pull/1) in [sergioandreslosadalavao-oss/educore](https://github.com/sergioandreslosadalavao-oss/educore)
-3.  Merged PR [#17](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica/pull/17) in [sergioandreslosadalavao-oss/sistema-gestion-academica](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica)
-4.  Opened PR [#17](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica/pull/17) in [sergioandreslosadalavao-oss/sistema-gestion-academica](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica)
-5.  Merged PR [#16](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica/pull/16) in [sergioandreslosadalavao-oss/sistema-gestion-academica](https://github.com/sergioandreslosadalavao-oss/sistema-gestion-academica)
+1. 🗣 Commented on [#13](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/13#issuecomment-7586231245) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+2. 🗣 Commented on [#2](https://github.com/sergioandreslosadalavao-oss/DENTIX/issues/2#issuecomment-7586302561) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+3. 🔒 Closed issue [#2](https://github.com/sergioandreslosadalavao-oss/DENTIX/issues/2) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+4. 🔒 Closed issue [#3](https://github.com/sergioandreslosadalavao-oss/DENTIX/issues/3) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+5. 🗣 Commented on [#3](https://github.com/sergioandreslosadalavao-oss/DENTIX/issues/3#issuecomment-7586282519) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
 <!--END_SECTION:activity-->
 
 ---
