@@ -81,11 +81,11 @@ Gestion de redes y mantenimiento de equipos. Fuera del teclado: videojuegos (sag
 </div>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#21](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/21) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
-2. ℹ️ Labeled PR [#21](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/21) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
-3. ℹ️ Assigned PR [#21](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/21) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
-4. ℹ️ Labeled PR [#21](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/21) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
-5. 💪 Opened PR [#21](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/21) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+1. ℹ Labeled PR [#21](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/21) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+2. ℹ Labeled PR [#21](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/21) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+3. ℹ Assigned PR [#21](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/21) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+4. ℹ Labeled PR [#21](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/21) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+5.  Opened PR [#21](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/21) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
 <!--END_SECTION:activity-->
 
 ---
