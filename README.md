@@ -81,11 +81,11 @@ Gestion de redes y mantenimiento de equipos. Fuera del teclado: videojuegos (sag
 </div>
 
 <!--START_SECTION:activity-->
-1.  Merged PR [#41](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/41) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
-2.  Opened PR [#41](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/41) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
-3.  Published release [DENTIX_version_1.0](https://github.com/sergioandreslosadalavao-oss/DENTIX/releases/tag/version_1.0) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
-4.  Merged PR [#32](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/32) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
-5.  Opened PR [#32](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/32) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+1. 🎉 Merged PR [#41](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/41) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+2. 💪 Opened PR [#41](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/41) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+3. 🚀 Published release [DENTIX_version_1.0](https://github.com/sergioandreslosadalavao-oss/DENTIX/releases/tag/version_1.0) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+4. 🎉 Merged PR [#32](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/32) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
+5. 💪 Opened PR [#32](https://github.com/sergioandreslosadalavao-oss/DENTIX/pull/32) in [sergioandreslosadalavao-oss/DENTIX](https://github.com/sergioandreslosadalavao-oss/DENTIX)
 <!--END_SECTION:activity-->
 
 ---
